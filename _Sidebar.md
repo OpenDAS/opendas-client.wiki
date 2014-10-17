@@ -14,6 +14,7 @@
     * [OpenDAS Client](https://github.com/ASPerience/opendas-client/wiki)
     * [Odoo](https://github.com/ASPerience/opendas-addons/wiki)
     * [Talend](https://github.com/ASPerience/opendas-talend/wiki)
+    * [PostgreSQL](https://github.com/ASPerience/opendas-docs/wiki/PostgreSQL)
 * Using OpenDAS
  * Interface Type
  * Interface configuration
