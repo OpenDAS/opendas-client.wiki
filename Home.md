@@ -30,14 +30,14 @@
     -- warnings_on_material_on_start, display (1) or not (0) warning message if a material is disconnected at the running of DAS
     warnings_on_material_on_start: 0
 
-   -- warnings_on_material_disconnect, display (1) or not (0) warning message if a material is disconnected
-   warnings_on_material_disconnect: 1
+    -- warnings_on_material_disconnect, display (1) or not (0) warning message if a material is disconnected
+    warnings_on_material_disconnect: 1
 
-   -- warnings_on_button_background, display (1) or (0) not warning message if a background function is  associated at a button
-   warnings_on_button_background: 1
+    -- warnings_on_button_background, display (1) or (0) not warning message if a background function is  associated at a button
+    warnings_on_button_background: 1
 
-   -- loading_configuration_on_start, load configuration only on start (1) or for each loading of procedure (0)
-   loading_configuration_on_start : 0
+    -- loading_configuration_on_start, load configuration only on start (1) or for each loading of procedure (0)
+    loading_configuration_on_start : 0
 
 ### Starting up
     cd ~/workspace/opendas/client/
