@@ -1,7 +1,7 @@
 ### Pull up from Github
     mkdir -p ~/workspace/opendas/ ( Eclipse Workspace )
     cd ~/workspace/opendas/
-    git clone https://github.com/ASPerience/opendas-client.git client
+    git clone https://github.com/OpenDAS/opendas-client.git client
 
 ### Configuration
     -- ACTIVEMQ PARAMETERS
