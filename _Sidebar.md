@@ -28,6 +28,7 @@
      * [Keyboard view](https://github.com/ASPerience/opendas-docs/wiki/Keyboard-View)
      * [Calendar view](https://github.com/ASPerience/opendas-docs/wiki/Calendar-View)
      * [Material Communication & Support](https://github.com/ASPerience/opendas-docs/wiki/Material-Communication-&-Support)
+     * [Supervision view](https://github.com/OpenDAS/opendas-docs/wiki/Supervision-View)
 * Procedures examples
      * [Connection/Disconnection](https://github.com/ASPerience/opendas-docs/wiki/Connection-Disconnection)
      * [Workcenter Entry/Out](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Entry-Exit)
