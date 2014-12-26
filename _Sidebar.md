@@ -31,4 +31,4 @@
      * [Supervision view](https://github.com/OpenDAS/opendas-docs/wiki/Supervision-View)
 * Procedures examples
      * [Connection/Disconnection](https://github.com/ASPerience/opendas-docs/wiki/Connection-Disconnection)
-     * [Workcenter Entry/Out](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Entry-Exit)
+     * [Workcenter Entry/Out](https://github.com/ASPerience/opendas-docs/wiki/Workcenter-Entrance-Exit)
