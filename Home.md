@@ -1,4 +1,4 @@
-### Pull up from Github
+### Pull from Github
     mkdir -p ~/workspace/opendas/ ( Eclipse Workspace )
     cd ~/workspace/opendas/
     git clone https://github.com/OpenDAS/opendas-client.git client
