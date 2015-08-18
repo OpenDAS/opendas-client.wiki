@@ -42,3 +42,8 @@
 ### Starting up
     cd ~/workspace/opendas/client/
     java -jar bin/opendas-client.jar config/opendas-client.conf
+
+### RXTX library
+
+    -- you must put the library directly in java
+    sudo cp ~/opendas_projects/opendas-client/lib/RXTXcomm.jar /usr/lib/jvm/java-7-oracle/jre/lib/ext/
