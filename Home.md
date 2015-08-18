@@ -46,4 +46,4 @@
 ### RXTX library
 
     -- you must put the library directly in java
-    sudo cp ~/opendas_projects/opendas-client/lib/RXTXcomm.jar /usr/lib/jvm/java-7-oracle/jre/lib/ext/
+    sudo cp ~/workspace/opendas/client/lib/RXTXcomm.jar /usr/lib/jvm/java-7-oracle/jre/lib/ext/
